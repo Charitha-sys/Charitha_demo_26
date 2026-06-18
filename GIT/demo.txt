@@ -1,2 +1,0 @@
-This code line 1 is for demobranchA for version 4B
-This code line 2 is for demobranchA for version 4B
